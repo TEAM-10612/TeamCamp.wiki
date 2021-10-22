@@ -1,1 +1,1 @@
-[프로토 타입](https://ovenapp.io/view/EVlPpVHEBzw9JJl4rEjjmSRTWm2T7R4g/MjXDa)
+[프로토 타입](https://ovenapp.io/view/EVlPpVHEBzw9JJl4rEjjmSRTWm2T7R4g/eIdvJ)
