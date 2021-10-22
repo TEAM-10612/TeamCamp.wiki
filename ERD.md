@@ -1,1 +1,1 @@
-.
+![스크린샷 2021-10-22 오후 11 09 31](https://user-images.githubusercontent.com/73993220/138468745-2d7581d2-a6c0-4066-8bd8-24f146b424bf.png)
