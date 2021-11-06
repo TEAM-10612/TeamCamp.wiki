@@ -26,11 +26,17 @@
 
 ## 💡Nginx
 👉 무중단 배포를 위해 사용하였습니다. 추후 로드밸런싱도 Nginx 사용 예정. 
-👉 Nginx는 전세계에서 가장 많이 사용하는 웹 서버중 하나이다.
-## 💡AWS CodeDeploy
+👉 Nginx는 전세계에서 가장 많이 사용하는 웹 서버중 하나이다.  
+
+## 💡AWS CodeDeploy   
+TravisCI로 Build 된 파일을 EC2 인스턴스로 전달하기 위해 사용하였습니다.  
+
 ## 💡s3
-👉 프로젝트에 사용되는 이미지를 저장할때 사용하고 배포 자동화를 할때 CodeDeploy는 저장 기능이 없기 때문에 CodeDeploy가 가져갈수 있는 공간입니다.
+👉 프로젝트에 사용되는 이미지를 저장할때 사용하고 배포 자동화를 할때 CodeDeploy는 저장 기능이 없기 때문에 CodeDeploy가 가져갈수 있는 공간입니다.  
+
 ## 💡Travis CI
+젠킨스는 인스턴스가 하나 더 필요해서 CI툴로는 Travis Ci를 선택하였습니다.   
+Travis Ci는 깃헙에서 제공하는 무료 CI 서비스 입니다.  
 
 
 
