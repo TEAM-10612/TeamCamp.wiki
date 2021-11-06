@@ -12,7 +12,7 @@
 
 ## **Feat. 구현기능**
 ***
-➡️ 구현 기능 : [구현 기능 보기](https://github.com/CampShare/TeamCamp/wiki/Usecase)
+➡️ 구현 기능 : [구현 기능 보기](https://github.com/CampShare/TeamCamp/wiki/Feat.구현기능)
 
 
 
