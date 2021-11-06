@@ -10,13 +10,11 @@
 ***
 ➡️ER 다이어그램 : [ER 다이어그램](https://github.com/CampShare/TeamCamp/wiki/ERD)
 
-## **Usecase**
+## **Feat. 구현기능**
 ***
-➡️ 사전 설계 : [설계 사전 계획 보기](https://github.com/CampShare/TeamCamp/wiki/Usecase)
+➡️ 구현 기능 : [구현 기능 보기](https://github.com/CampShare/TeamCamp/wiki/Usecase)
 
-## **Feat.구현 기능**
-***
-➡️ 구현 기능 :[구현 기능 보기](https://github.com/CampShare/TeamCamp/wiki/Feat.-구현기능)
+
 
 ## **Issue**
 ***
