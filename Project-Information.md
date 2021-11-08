@@ -1,4 +1,4 @@
-<img width="650" alt="1" src="https://user-images.githubusercontent.com/73993220/140023866-47d1f97a-a841-4d97-b296-9edff7c3ce30.jpg">
+<img width="650" alt="1" src="https://user-images.githubusercontent.com/73993220/140742165-d0c2f596-281f-4bc4-8d4a-d30f2f76bc39.jpg">
 
 # Git flow 전략 사용 
 <img width="517" alt="스크린샷 2021-11-03 오후 4 47 24" src="https://user-images.githubusercontent.com/73993220/140024652-d6d45917-5cc4-44a6-84ff-518a271d2cf1.png">  
