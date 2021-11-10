@@ -1,25 +1,29 @@
 ## **Project Information**
-***
 ➡️프로젝트 정보 : [Project Information 보기](https://github.com/CampShare/TeamCamp/wiki/Project-Information) 
 
-## **Prototype**
 ***
+## **Prototype**
 ➡️ 카카오 오븐 : [prototype](https://github.com/CampShare/TeamCamp/wiki/Prototype)
 
-## **ERD**
+
 ***
+## **API-GUIDE**
+➡️ API_GUIDE : [API_GUIDE](https://ryudongjae.github.io)
+
+***
+## **ERD**
 ➡️ER 다이어그램 : [ER 다이어그램](https://github.com/CampShare/TeamCamp/wiki/ERD)
 
-## **Feat. 구현기능**
 ***
+## **Feat. 구현기능**
 ➡️ 구현 기능 : [구현 기능 보기](https://github.com/CampShare/TeamCamp/wiki/Feat.구현기능)
 
-
-
-## **Issue**
 ***
+## **Issue**
 ➡️ 이슈 : [발생 이슈 및 해결 보기](https://github.com/CampShare/TeamCamp/wiki/Issue)
 
-## **UseTechnology**
 ***
+## **UseTechnology**
 ➡️ 사용기술 : [사용기술 보기](https://github.com/CampShare/TeamCamp/wiki/UseTechnology)
+
+
