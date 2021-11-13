@@ -30,5 +30,9 @@ TravisCI로 Build 된 파일을 EC2 인스턴스로 전달하기 위해 사용�
 Travis Ci는 깃헙에서 제공하는 무료 CI 서비스 입니다.  
 
 
+##서버 
+https://console.aws.amazon.com/billing/home?region=ap-northeast-2#/
+
+
 
 
