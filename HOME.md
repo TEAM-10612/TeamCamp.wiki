@@ -26,4 +26,7 @@
 ## **UseTechnology**
 ➡️ 사용기술 : [사용기술 보기](https://github.com/CampShare/TeamCamp/wiki/UseTechnology)
 
+***
+## **EC2 Server**
+➡️ Server : [EC2 Server](http://ec2-3-37-121-130.ap-northeast-2.compute.amazonaws.com)
 
