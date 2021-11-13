@@ -1,14 +1,5 @@
 <img width="650" alt="1" src="https://user-images.githubusercontent.com/73993220/140742165-d0c2f596-281f-4bc4-8d4a-d30f2f76bc39.jpg">
 
-# Git flow 전략 사용 
-<img width="517" alt="스크린샷 2021-11-03 오후 4 47 24" src="https://user-images.githubusercontent.com/73993220/140024652-d6d45917-5cc4-44a6-84ff-518a271d2cf1.png">  
-
-➡️master : 배포 단계에 출시될 수 있는 브랜치.  
-➡️develop : 개발 브랜치로 이 브런치를 기준으로 각자 작업한 기능들을 합친다.  
-➡️feature : 단위 기능을 개발하는 브랜치로 기능개발이 완료되면 develop 브랜치에 합친다.  
-➡️release : 배포 버전을 준비하는 브랜치.    
-➡️hotfix : 배포시에 버그가 생길 경우 수정하는 브랜치. 
-
 
 ## 💡EC2
 👉웹서버를 구성하는 대표 서버입니다. 사양은 [t2.micro]로 프리티어를 사용해서 구성했습니다.  
