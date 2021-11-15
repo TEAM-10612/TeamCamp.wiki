@@ -28,6 +28,6 @@
 
 ***
 ## **EC2 Server**
-➡️ Server : [EC2 Server](http://ec2-3-37-121-130.ap-northeast-2.compute.amazonaws.com).  
+~~➡️ Server : [EC2 Server](http://ec2-3-37-121-130.ap-northeast-2.compute.amazonaws.com)~~. 
 **11/15일 비용문제로 폐쇠**
 
