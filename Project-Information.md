@@ -13,8 +13,8 @@
 
 ## 💡AWS RDS
 👉 MYSQL    
-추후 master/slave 분리
-
+master/slave 분리
+https://jarvics.tistory.com/74?category=982155
 ## 💡Nginx
 👉 무중단 배포를 위해 사용하였습니다. 추후 로드밸런싱도 Nginx 사용 예정.   
 👉 Nginx는 전세계에서 가장 많이 사용하는 웹 서버중 하나이다.  
